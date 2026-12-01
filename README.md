@@ -1,5 +1,7 @@
 # Tessera Chord Synth
 
+[Open the live app](https://martinsolent.github.io/chord-synth-app/)
+
 Tessera is a hands-on chord instrument for exploring and playing rich, layered chords. Choose a starting note, shape it into a chord, add extra notes, and play it with one of several sounds and performance styles. The display shows the chord you are playing and the notes it contains, while the animated note strip gives you a visual sense of the sound.
 
 ## How to play
