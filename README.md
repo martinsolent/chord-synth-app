@@ -1,1 +1,1 @@
-# chord-synth-app
+# Tessera Chord Synth App
